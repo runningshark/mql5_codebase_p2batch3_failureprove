@@ -1,0 +1,202 @@
+[
+ {
+  "id": "22479",
+  "plat": "mt5",
+  "title": "Exp_TimeZonePivotsOpenSystem_Tm_Plus",
+  "status": "测",
+  "reason": "TimeZonePivots 通道（每天 0 点开盘价 ±20 点）收盘突破转色开仓、反色平仓，持仓 720 分钟强平；和已测 22429 区别是 Offset 200 和持仓时限",
+  "func": "X22479"
+ },
+ {
+  "id": "21956",
+  "plat": "mt5",
+  "title": "Ravi AO",
+  "status": "测",
+  "reason": "AO 和 RAVI(EMA7/EMA65) 同一根一起过零开仓，止损 15 止盈 45 点 + 5/5 移动止损",
+  "func": "X21956"
+ },
+ {
+  "id": "16245",
+  "plat": "mt5",
+  "title": "Exp_STLMCandle",
+  "status": "测",
+  "reason": "STLMCandle（SATL−RSTL 再 JJMA 的开/收蜡烛）H4 转色开仓、反色平仓",
+  "func": "X16245"
+ },
+ {
+  "id": "22478",
+  "plat": "mt5",
+  "title": "Exp_Hans_Indicator_Cloud_System_Tm_Plus",
+  "status": "测",
+  "reason": "Hans 云：服务器 0–4 点区间 ±10 点突破转色开仓（M30），持仓 1500 分钟强平；和已测 22477 区别是持仓时限",
+  "func": "X22478"
+ },
+ {
+  "id": "18677",
+  "plat": "mt5",
+  "title": "ExpertClor_v01",
+  "status": "不测",
+  "reason": "纯平仓工具（测试器里机械交替开单），且要 StopATR_auto 指标，源码不在文件里",
+  "func": null
+ },
+ {
+  "id": "22481",
+  "plat": "mt5",
+  "title": "Exp_XWPR_Histogram_Vol_Direct",
+  "status": "不测",
+  "reason": "指标是 WPR×tick volume 再平滑，要成交量",
+  "func": null
+ },
+ {
+  "id": "16561",
+  "plat": "mt5",
+  "title": "Exp_MFI_Slowdown",
+  "status": "不测",
+  "reason": "MFI_Slowdown 基于 MFI，要成交量",
+  "func": null
+ },
+ {
+  "id": "15841",
+  "plat": "mt5",
+  "title": "Exp_Volume_Weighted_MA",
+  "status": "不测",
+  "reason": "成交量加权均线，要成交量",
+  "func": null
+ },
+ {
+  "id": "14400",
+  "plat": "mt5",
+  "title": "Exp_MACD-2",
+  "status": "测",
+  "reason": "MACD-2 云（MACD 主线/SMA 信号线）H4 交叉反手",
+  "func": "X14400"
+ },
+ {
+  "id": "20905",
+  "plat": "mt5",
+  "title": "Exp_CandlesticksBW_Tm",
+  "status": "测",
+  "reason": "CandlesticksBW（AO、AC 同向）H4 转色开仓，每天服务器 23:59 强平；和已测 16081 区别是 23:59 强平",
+  "func": "X20905"
+ },
+ {
+  "id": "15248",
+  "plat": "mt5",
+  "title": "Exp_NRTR_extr",
+  "status": "测",
+  "reason": "NRTR_extr（10 根平均振幅比例的跟踪线）H1 翻转箭头反手；dK 按振幅÷价格换算",
+  "func": "X15248"
+ },
+ {
+  "id": "18323",
+  "plat": "mt5",
+  "title": "Exp_PercentageCrossover",
+  "status": "测",
+  "reason": "PercentageCrossover(1%) H4 转色反手，每天服务器 23:59 强平",
+  "func": "X18323"
+ },
+ {
+  "id": "15187",
+  "plat": "mt5",
+  "title": "Exp_BykovTrend",
+  "status": "测",
+  "reason": "BykovTrend（WPR9 过 −30/−70 的状态翻转箭头）H1 反手",
+  "func": "X15187"
+ },
+ {
+  "id": "22490",
+  "plat": "mt5",
+  "title": "Exp_ColorMETRO_Duplex",
+  "status": "不测",
+  "reason": "和 23203（Exp_ColorMETRO_MMRec_Duplex）重复：开平仓规则和默认参数相同，只差按亏损缩手数",
+  "func": null
+ },
+ {
+  "id": "22117",
+  "plat": "mt5",
+  "title": "Exp_XHullTrend_Digit",
+  "status": "测",
+  "reason": "XHullTrend_Digit（LWMA Hull 线和其平滑线，按 10 点取整）H8 交叉反手",
+  "func": "X22117"
+ },
+ {
+  "id": "22607",
+  "plat": "mt5",
+  "title": "Exp_XBullsBearsEyes_Vol_Direct",
+  "status": "不测",
+  "reason": "指标是 BullsBearsEyes×tick volume 再平滑，要成交量",
+  "func": null
+ },
+ {
+  "id": "15234",
+  "plat": "mt5",
+  "title": "Exp_Stalin",
+  "status": "测",
+  "reason": "Stalin（EMA14/21 交叉 + RSI17 过 50，5 位报价下 1 点确认）H1 箭头反手",
+  "func": "X15234"
+ },
+ {
+  "id": "13588",
+  "plat": "mt5",
+  "title": "Exp_EMA-Crossover_Signal",
+  "status": "测",
+  "reason": "EMA-Crossover_Signal（LWMA5/6 交叉后再确认一根）H4 箭头反手",
+  "func": "X13588"
+ },
+ {
+  "id": "22480",
+  "plat": "mt5",
+  "title": "Exp_XWPR_Histogram_Vol",
+  "status": "不测",
+  "reason": "指标是 WPR×tick volume 再平滑，要成交量",
+  "func": null
+ },
+ {
+  "id": "11372",
+  "plat": "mt5",
+  "title": "Exp_ExchangePrice",
+  "status": "测",
+  "reason": "ExchangePrice（96 根和 288 根动量比较）H8 交叉反手",
+  "func": "X11372"
+ },
+ {
+  "id": "21001",
+  "plat": "mt5",
+  "title": "Exp_ColorX2MA_X2",
+  "status": "测",
+  "reason": "ColorX2MA 双周期：H6 斜率定趋势平反向，M30 转色顺趋势开仓",
+  "func": "X21001"
+ },
+ {
+  "id": "12711",
+  "plat": "mt5",
+  "title": "Exp_ForexProfitBoost_2nb",
+  "status": "测",
+  "reason": "ForexProfitBoost_2nb 云 = H6 上 EMA7/SMA21 交叉反手",
+  "func": "X12711"
+ },
+ {
+  "id": "21054",
+  "plat": "mt5",
+  "title": "Exp_ColorXDerivative",
+  "status": "测",
+  "reason": "ColorXDerivative（34 根价格导数 JJMA 平滑）H12 变色开仓/平仓",
+  "func": "X21054"
+ },
+ {
+  "id": "16947",
+  "plat": "mt5",
+  "title": "Exp_FisherTransform_X2",
+  "status": "测",
+  "reason": "FisherTransform 双周期：H6 Fisher/信号线定趋势平反向，M30 交叉顺趋势开仓",
+  "func": "X16947"
+ },
+ {
+  "id": "13626",
+  "plat": "mt5",
+  "title": "Exp_FatlMacd",
+  "status": "测",
+  "reason": "FatlMacd（收盘−FATL 再 T3）H12 斜率转折反手",
+  "func": "X13626"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "19502",
+  "plat": "mt5",
+  "title": "Exp_CMO_Duplex",
+  "status": "测",
+  "reason": "CMO(14) 上穿/下穿 0 轴开仓、反向状态平仓，H4，多空两个 magic 独立管理",
+  "func": "X19502"
+ },
+ {
+  "id": "15189",
+  "plat": "mt5",
+  "title": "Exp_FiboCandles",
+  "status": "测",
+  "reason": "FiboCandles 颜色 1→0 开多、0→1 开空，H1",
+  "func": "X15189"
+ },
+ {
+  "id": "22392",
+  "plat": "mt5",
+  "title": "Exp_BrainTrend2_AbsolutelyNoLagLwma_X2MACandle_MMRec",
+  "status": "测",
+  "reason": "三套 H6 系统（BrainTrend2、AbsolutelyNoLagLwma、X2MACandle 颜色翻转），每套多空各一个 magic；比已测 21363 多了 X2MACandle 和分 magic",
+  "func": "X22392"
+ },
+ {
+  "id": "17076",
+  "plat": "mt5",
+  "title": "Exp_WeightOscillator",
+  "status": "不测",
+  "reason": "WeightOscillator 含 MFI（tick volume），要成交量",
+  "func": null
+ },
+ {
+  "id": "15215",
+  "plat": "mt5",
+  "title": "Exp_Karacatica",
+  "status": "测",
+  "reason": "Karacatica 箭头（70 根动量 + DI 方向，交替出现），H1，无箭头时按最近箭头平仓",
+  "func": "X15215"
+ },
+ {
+  "id": "18817",
+  "plat": "mt5",
+  "title": "Exp_ForceTrend",
+  "status": "测",
+  "reason": "ForceTrend（Fisher 变换）颜色翻转开仓，H4",
+  "func": "X18817"
+ },
+ {
+  "id": "15228",
+  "plat": "mt5",
+  "title": "Exp_SilverTrend",
+  "status": "测",
+  "reason": "SilverTrend_Signal 箭头（9 根区间 30% 阈值的状态翻转），H1",
+  "func": "X15228"
+ },
+ {
+  "id": "16681",
+  "plat": "mt5",
+  "title": "Exp_X2MA_Digit_DM_361",
+  "status": "测",
+  "reason": "H4 ColorX2MA_Digit 定趋势，M30 ColorDM_361 颜色翻转进场",
+  "func": "X16681"
+ },
+ {
+  "id": "22489",
+  "plat": "mt5",
+  "title": "Exp_VortexIndicator_Duplex",
+  "status": "不测",
+  "reason": "和已测 23180（Exp_VortexIndicator_MMRec_Duplex）重复：信号和默认参数相同，只差 MMRec 手数",
+  "func": null
+ },
+ {
+  "id": "17455",
+  "plat": "mt5",
+  "title": "Exp_TDI-2_ReOpen",
+  "status": "测",
+  "reason": "TDI-2 的 Direct 线穿越 TDI 线，H4；同向加仓部分按单仓不做",
+  "func": "X17455"
+ },
+ {
+  "id": "15950",
+  "plat": "mt5",
+  "title": "Exp_AroonOscillatorSignAlert",
+  "status": "测",
+  "reason": "Aroon 振荡器上穿 −50 买、下穿 +50 卖（箭头型），H4",
+  "func": "X15950"
+ },
+ {
+  "id": "17666",
+  "plat": "mt5",
+  "title": "Exp_CGOscillator_X2",
+  "status": "测",
+  "reason": "H6 CG 振荡器定趋势，M30 CG 穿越信号线进场",
+  "func": "X17666"
+ },
+ {
+  "id": "13823",
+  "plat": "mt5",
+  "title": "Exp_Instantaneous_TrendFilter",
+  "status": "测",
+  "reason": "Ehlers 瞬时趋势线与 Trigger 交叉，H4",
+  "func": "X13823"
+ },
+ {
+  "id": "18134",
+  "plat": "mt5",
+  "title": "Exp_XFatlXSatlCloud",
+  "status": "测",
+  "reason": "XFATL / XSATL（JJMA 平滑）交叉，H8",
+  "func": "X18134"
+ },
+ {
+  "id": "13194",
+  "plat": "mt5",
+  "title": "Exp_ColorZeroLAG_MA",
+  "status": "测",
+  "reason": "ZeroLAG MA（SMA12/JJMA5）斜率转折，H4",
+  "func": "X13194"
+ },
+ {
+  "id": "14346",
+  "plat": "mt5",
+  "title": "Exp_i-GAP",
+  "status": "不测",
+  "reason": "信号只来自开盘跳空，加密货币连续成交几乎没有跳空",
+  "func": null
+ },
+ {
+  "id": "13715",
+  "plat": "mt5",
+  "title": "Exp_ColorHMA",
+  "status": "测",
+  "reason": "HMA(13) 斜率转折，H8",
+  "func": "X13715"
+ },
+ {
+  "id": "21654",
+  "plat": "mt5",
+  "title": "Exp_XAng_Zad_C_Tm_MMRec",
+  "status": "测",
+  "reason": "XAng_Zad_C 两条 JJMA 线交叉，H4，多空分 magic，服务器 23:59 强平",
+  "func": "X21654"
+ },
+ {
+  "id": "16215",
+  "plat": "mt5",
+  "title": "Exp_i-SpectrAnalysis_Chaikin",
+  "status": "不测",
+  "reason": "Chaikin 振荡器要成交量",
+  "func": null
+ },
+ {
+  "id": "14813",
+  "plat": "mt5",
+  "title": "Exp_BSI",
+  "status": "不测",
+  "reason": "BSI 默认按 tick volume 加权，要成交量",
+  "func": null
+ },
+ {
+  "id": "21092",
+  "plat": "mt5",
+  "title": "Exp_WAMI_Cloud_X2",
+  "status": "测",
+  "reason": "H6 WAMI 定趋势，M30 WAMI 穿越信号线进场",
+  "func": "X21092"
+ },
+ {
+  "id": "15906",
+  "plat": "mt5",
+  "title": "Exp_PChannel_System",
+  "status": "测",
+  "reason": "价格通道（20 根，右移 2）突破颜色翻转，H4",
+  "func": "X15906"
+ },
+ {
+  "id": "14344",
+  "plat": "mt5",
+  "title": "Exp_PA_Oscillator",
+  "status": "测",
+  "reason": "PA 振荡器（MACD 的一阶差分）变号，H8",
+  "func": "X14344"
+ },
+ {
+  "id": "15227",
+  "plat": "mt5",
+  "title": "Exp_Sidus",
+  "status": "测",
+  "reason": "Sidus：LWMA5/LWMA8 交叉或 LWMA8/EMA28 交叉箭头，H1",
+  "func": "X15227"
+ },
+ {
+  "id": "16937",
+  "plat": "mt5",
+  "title": "Exp_AdaptiveCGOscillator_X2",
+  "status": "不测",
+  "reason": "指标依赖 CyclePeriod 指标，源码不在文件里",
+  "func": null
+ }
+]

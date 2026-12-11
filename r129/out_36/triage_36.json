@@ -1,0 +1,202 @@
+[
+ {
+  "id": "17434",
+  "plat": "mt5",
+  "title": "Exp_Fractal_WeightOscillator",
+  "status": "不测",
+  "reason": "要 Fractal_RSI/Fractal_MFI/Fractal_WPR/Fractal_DeMarker 四个子指标（#resource 的 .ex5，源码不在文件里），其中 Fractal_MFI 还要 tick 成交量；H6 周期",
+  "func": null
+ },
+ {
+  "id": "12830",
+  "plat": "mt5",
+  "title": "Exp_ADXCrossing",
+  "status": "测",
+  "reason": "ADXCrossing：MT5 iADX(50) 的 +DI/−DI 交叉箭头开仓、最近箭头反向平仓（H1），止损 100 止盈 200 点",
+  "func": "X12830"
+ },
+ {
+  "id": "16427",
+  "plat": "mt5",
+  "title": "Exp_JSatlCandle",
+  "status": "测",
+  "reason": "JSatlCandle：开盘价/收盘价各做 SATL→JJMA(5,100)，颜色翻转开仓（H4）",
+  "func": "X16427"
+ },
+ {
+  "id": "16958",
+  "plat": "mt5",
+  "title": "Exp_2pbIdealMA_ReOpen",
+  "status": "测",
+  "reason": "2pbIdeal1MA 上穿/下穿 2pbIdeal3MA（H4）；盈利加仓（每 300 个 5 位点、最多 10 次）省略，按单仓只测信号",
+  "func": "X16958"
+ },
+ {
+  "id": "14103",
+  "plat": "mt5",
+  "title": "Exp_FrAMACandle",
+  "status": "测",
+  "reason": "FrAMACandle：MT5 内置 iFrAMA(14) 开盘价版 vs 收盘价版颜色翻转（H4）",
+  "func": "X14103"
+ },
+ {
+  "id": "22909",
+  "plat": "mt5",
+  "title": "Exp_XFisher_org_v1",
+  "status": "测",
+  "reason": "XFisher_org_v1（Fisher→JJMA 5）由降转升开多、由升转降开空（H4）",
+  "func": "X22909"
+ },
+ {
+  "id": "18942",
+  "plat": "mt5",
+  "title": "Exp_Stopreversal",
+  "status": "测",
+  "reason": "Stopreversal（0.4% 价格跟踪线翻转）箭头开仓、最近箭头反向平仓（H4）",
+  "func": "X18942"
+ },
+ {
+  "id": "21558",
+  "plat": "mt5",
+  "title": "Exp_DEMA_Range_Channel_Tm_Plus",
+  "status": "测",
+  "reason": "收盘突破 DEMA(高,14)/DEMA(低,14) 通道的颜色翻转开仓（H8），持仓最多 1920 分钟",
+  "func": "X21558"
+ },
+ {
+  "id": "14981",
+  "plat": "mt5",
+  "title": "Exp_Stochastic_Histogram",
+  "status": "测",
+  "reason": "Stochastic_Histogram 默认 TMode=Cross：Stoch(5,3,3) 主线/信号线交叉反手（H4）",
+  "func": "X14981"
+ },
+ {
+  "id": "18040",
+  "plat": "mt5",
+  "title": "Exp_Stochastic_Chaikins_Volatility",
+  "status": "测",
+  "reason": "Stochastic_Chaikins_Volatility（SMA10 振幅的 5 根随机值→JJMA5）由降转升开多（H4）",
+  "func": "X18040"
+ },
+ {
+  "id": "20885",
+  "plat": "mt5",
+  "title": "Exp_SilverTrend_CrazyChart",
+  "status": "测",
+  "reason": "SilverTrend_CrazyChart：A 线上穿自身滞后 8 根的值开多，反之开空（H1）",
+  "func": "X20885"
+ },
+ {
+  "id": "16938",
+  "plat": "mt5",
+  "title": "Exp_Fractal_RSI",
+  "status": "测",
+  "reason": "Fractal_RSI（分形维数调节周期的 RSI）上穿 40 开多、下穿 60 开空（H4）",
+  "func": "X16938"
+ },
+ {
+  "id": "17654",
+  "plat": "mt5",
+  "title": "Exp_ttm-trend_ReOpen",
+  "status": "测",
+  "reason": "ttm-trend（Heikin-Ashi + 实体内含继承颜色）颜色翻转开仓（H4）；盈利加仓省略，按单仓只测信号",
+  "func": "X17654"
+ },
+ {
+  "id": "19501",
+  "plat": "mt5",
+  "title": "Exp_Daniella",
+  "status": "测",
+  "reason": "Daniella：ATR15 局部低点拐头时按 K 线阴阳出箭头，最近箭头反向平仓（H1）",
+  "func": "X19501"
+ },
+ {
+  "id": "22491",
+  "plat": "mt5",
+  "title": "Exp_ColorMaRsi-Trigger_Duplex",
+  "status": "不测",
+  "reason": "和已测 23292（Exp_ColorMaRsi-Trigger_MMRec_Duplex）重复：指标源码完全相同、默认参数相同，EA 只差 MMRec 手数管理",
+  "func": null
+ },
+ {
+  "id": "22606",
+  "plat": "mt5",
+  "title": "Exp_XBullsBearsEyes_Vol",
+  "status": "不测",
+  "reason": "XBullsBearsEyes_Vol 用 tick 成交量（VolumeType=VOLUME_TICK），要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "16665",
+  "plat": "mt5",
+  "title": "Exp_X2MA_JFatl",
+  "status": "测",
+  "reason": "双周期：H4 ColorX2MA(SMA12→JJMA5) 定趋势，M30 ColorJFatl(5,100) 颜色翻转进场；趋势反向平仓",
+  "func": "X16665"
+ },
+ {
+  "id": "11254",
+  "plat": "mt5",
+  "title": "Exp_SlopeDirectionLine",
+  "status": "测",
+  "reason": "SlopeDirectionLine（Hull 式 LWMA12/6 → SMA3）颜色翻转开仓（H4）",
+  "func": "X11254"
+ },
+ {
+  "id": "12573",
+  "plat": "mt5",
+  "title": "Exp_HLRSign",
+  "status": "测",
+  "reason": "HLRSign MODE_OUT：HLR(40) 跌出 80 / 升出 20 的箭头开仓，最近箭头反向平仓（H1）",
+  "func": "X12573"
+ },
+ {
+  "id": "14270",
+  "plat": "mt5",
+  "title": "Exp_Dots",
+  "status": "测",
+  "reason": "Dots（NonLagMA，长度 10）颜色翻转开仓（H4）",
+  "func": "X14270"
+ },
+ {
+  "id": "21541",
+  "plat": "mt5",
+  "title": "Exp_CandleStop_System_Tm_Plus",
+  "status": "测",
+  "reason": "CandleStop_System：收盘突破前 5~9 根最高/最低的颜色翻转开仓（H8），持仓最多 1920 分钟",
+  "func": "X21541"
+ },
+ {
+  "id": "15753",
+  "plat": "mt5",
+  "title": "Exp_ColorRsiMACD",
+  "status": "测",
+  "reason": "ColorRsiMACD 默认 MACDdisposition：RSI 的 T3 MACD 穿 JJMA 信号线反手（H4）",
+  "func": "X15753"
+ },
+ {
+  "id": "21439",
+  "plat": "mt5",
+  "title": "Exp_Ang_Zad_C_Tm_MMRec",
+  "status": "测",
+  "reason": "Ang_Zad_C(4) 两条线交叉开仓（H12），多空两个魔术号；交易时段到 23:59 → 每天服务器 23:59 平仓；MMRec 手数忽略",
+  "func": "X21439"
+ },
+ {
+  "id": "21828",
+  "plat": "mt5",
+  "title": "Exp_Trend_Intensity_Index",
+  "status": "测",
+  "reason": "Trend_Intensity_Index(60,30) 进入 >80 开多、进入 <20 开空（H4）",
+  "func": "X21828"
+ },
+ {
+  "id": "18746",
+  "plat": "mt5",
+  "title": "Exp_Color_QEMA_Envelopes_Digit_System",
+  "status": "测",
+  "reason": "收盘突破上一根 QEMA(50) ±0.1% 包络的颜色翻转开仓（H4）",
+  "func": "X18746"
+ }
+]

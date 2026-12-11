@@ -1,0 +1,202 @@
+[
+ {
+  "id": "21861",
+  "plat": "mt5",
+  "title": "Exp_i-AnyRangeCldTail_System_Tm_Plus",
+  "status": "测",
+  "reason": "M30 上 2:00–7:00 区间突破颜色（含源码「区间前 K 线一律卖方色」缺陷，照字面）开平仓，持仓 1500 分钟强平",
+  "func": "X21861"
+ },
+ {
+  "id": "16615",
+  "plat": "mt5",
+  "title": "Exp_Trigger_Line",
+  "status": "测",
+  "reason": "线性回归终点 WT 与 LSMA 触发线交叉（等价于 WT 转向），H4",
+  "func": "X16615"
+ },
+ {
+  "id": "21119",
+  "plat": "mt5",
+  "title": "Exp_XPeriodCandle",
+  "status": "测",
+  "reason": "JJMA 平滑的 5 周期蜡烛颜色转多/转空开仓、反色平仓，H4",
+  "func": "X21119"
+ },
+ {
+  "id": "21886",
+  "plat": "mt5",
+  "title": "Exp_Iin_MA_Signal",
+  "status": "测",
+  "reason": "EMA10/SMA22 交叉箭头开仓并平反向，H1",
+  "func": "X21886"
+ },
+ {
+  "id": "13644",
+  "plat": "mt5",
+  "title": "Exp_FractalAMA_MBK",
+  "status": "测",
+  "reason": "分形自适应均线 FRAMA 与其触发线交叉，H4",
+  "func": "X13644"
+ },
+ {
+  "id": "22516",
+  "plat": "mt5",
+  "title": "Exp_UltraFatl_Duplex",
+  "status": "测",
+  "reason": "UltraFatl（11 条 JJMA 平滑 FATL 的多空计数）Bulls/Bears 交叉，多空两本账独立，H12",
+  "func": "X22516"
+ },
+ {
+  "id": "22869",
+  "plat": "mt5",
+  "title": "Exp_i-KlPrice_Vol",
+  "status": "不测",
+  "reason": "不测：i-KlPrice_Vol 指标用 tick volume（要成交量的一律不测）",
+  "func": null
+ },
+ {
+  "id": "12581",
+  "plat": "mt5",
+  "title": "Exp_Simple_Trading_System",
+  "status": "测",
+  "reason": "EMA2 与收盘位置的反转箭头开仓并平反向，H6",
+  "func": "X12581"
+ },
+ {
+  "id": "20953",
+  "plat": "mt5",
+  "title": "Exp_Sinewave2_X2",
+  "status": "测",
+  "reason": "Ehlers Sinewave：H6 定趋势、M30 LeadSine/Sine 交叉顺势进场；源码 0.001 价格阈值换成 10 点",
+  "func": "X20953"
+ },
+ {
+  "id": "21210",
+  "plat": "mt5",
+  "title": "Exp_BrainTrend2_AbsolutelyNoLagLwma",
+  "status": "测",
+  "reason": "BrainTrend2 颜色 + LWMA(LWMA) 颜色两套、4 个 magic；与已测 21363 规则相同但周期 H4、止损止盈 100/200（21363 是 H6、200/500）",
+  "func": "X21210"
+ },
+ {
+  "id": "20976",
+  "plat": "mt5",
+  "title": "Exp_AbsolutelyNoLagLwma_X2",
+  "status": "测",
+  "reason": "LWMA(LWMA7) 颜色：H6 定趋势、M30 转向顺势进场",
+  "func": "X20976"
+ },
+ {
+  "id": "22298",
+  "plat": "mt5",
+  "title": "Exp_Skyscraper_Fix_Duplex",
+  "status": "测",
+  "reason": "Skyscraper_Fix 买卖箭头开仓、反向趋势线出现平仓，多空两本账，H4",
+  "func": "X22298"
+ },
+ {
+  "id": "21557",
+  "plat": "mt5",
+  "title": "Exp_Rj_SlidingRangeRj_Digit_System_Tm_Plus",
+  "status": "测",
+  "reason": "收盘突破滑动高低区间（取整 10 点）颜色转多/转空开仓，持仓 1920 分钟强平，H8",
+  "func": "X21557"
+ },
+ {
+  "id": "15240",
+  "plat": "mt5",
+  "title": "Exp_WPRSIsignal",
+  "status": "测",
+  "reason": "WPR27 穿 −20/−80 加 RSI27 过滤的箭头开仓并平反向，H1",
+  "func": "X15240"
+ },
+ {
+  "id": "16214",
+  "plat": "mt5",
+  "title": "Exp_BalanceOfPower_Histogram",
+  "status": "测",
+  "reason": "T3 平滑的 Balance of Power 转向，H4",
+  "func": "X16214"
+ },
+ {
+  "id": "20670",
+  "plat": "mt5",
+  "title": "Exp_KWAN_RDP",
+  "status": "不测",
+  "reason": "不测：KWAN_RDP 指标里用 MFI（tick volume），要成交量的一律不测",
+  "func": null
+ },
+ {
+  "id": "16222",
+  "plat": "mt5",
+  "title": "Exp_RVIDiff",
+  "status": "测",
+  "reason": "T3 平滑的 RVI 主线减信号线转向，H6",
+  "func": "X16222"
+ },
+ {
+  "id": "15764",
+  "plat": "mt5",
+  "title": "Exp_iRSISign",
+  "status": "测",
+  "reason": "RSI14 上穿 30 / 下穿 70 箭头开仓并平反向，H1",
+  "func": "X15764"
+ },
+ {
+  "id": "13788",
+  "plat": "mt5",
+  "title": "Exp_Ichimoku_Osc",
+  "status": "测",
+  "reason": "JJMA 平滑的一目振荡器（收盘−SpanB−(Tenkan−Kijun)）转向，H8",
+  "func": "X13788"
+ },
+ {
+  "id": "22346",
+  "plat": "mt5",
+  "title": "Exp_Skyscraper_Fix_ColorAML",
+  "status": "测",
+  "reason": "Skyscraper 颜色线 + ColorAML 颜色两套、4 个 magic，H4",
+  "func": "X22346"
+ },
+ {
+  "id": "21359",
+  "plat": "mt5",
+  "title": "Exp_BykovTrend_ColorX2MA_MMRec",
+  "status": "测",
+  "reason": "与已测 21216 同指标同规则，但周期 H2、止盈 250 点（21216 是 H4、200），参数不同按规则要测；MMRec 手数忽略",
+  "func": "X21359"
+ },
+ {
+  "id": "16786",
+  "plat": "mt5",
+  "title": "Exp_CenterOfGravityCandle",
+  "status": "测",
+  "reason": "重心蜡烛（SMA×LWMA 再 SMA3）颜色转多/转空，H6",
+  "func": "X16786"
+ },
+ {
+  "id": "15900",
+  "plat": "mt5",
+  "title": "Exp_Donchian_Channels_System",
+  "status": "测",
+  "reason": "唐奇安 20（外扩 2%、右移 2 根）收盘突破颜色开仓、反向突破平仓，H4",
+  "func": "X15900"
+ },
+ {
+  "id": "15186",
+  "plat": "mt5",
+  "title": "Exp_ASCtrend",
+  "status": "测",
+  "reason": "ASCtrend（WPR 自适应周期）反转箭头开仓并平反向，H1",
+  "func": "X15186"
+ },
+ {
+  "id": "21144",
+  "plat": "mt5",
+  "title": "Exp_XPeriodCandle_X2",
+  "status": "测",
+  "reason": "XPeriodCandle：H6 颜色定趋势、M30 颜色转向顺势进场",
+  "func": "X21144"
+ }
+]
